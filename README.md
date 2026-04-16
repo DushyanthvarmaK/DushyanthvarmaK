@@ -1,7 +1,7 @@
 # Hi, I'm Dushyanth 👋
 
 🎓 Master's Student in Computational Science & Engineering (Germany)  
-⚙️ Background in Mechanical Engineering  
+⚙️ Background in Computational Engineering  
 🤖 Focus: Machine Learning for Simulation & Optimization  
 
 ## 🔧 What I do
